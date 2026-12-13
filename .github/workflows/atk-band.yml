@@ -39,7 +39,7 @@ jobs:
           SNI = os.environ["SNI"]
           HOURS = float(os.environ["HOURS"])
           N = int(os.environ["THREADS"])
-          PATH = "/yfl/v1/avatar/1.png"
+          PATH = "/assets/feature-alchemy.jpg"
 
           ctx = ssl.create_default_context()
           ctx.check_hostname = False
